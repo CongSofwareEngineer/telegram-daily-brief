@@ -50,7 +50,10 @@
     "llama:Unlock Protocol:1796083200",
     "llama:Permapod:1795996800",
     "llama:Electrum-LTC:1796083200",
-    "llama:ApeChain Bridge:1796169600"
+    "llama:ApeChain Bridge:1796169600",
+    "llama:Hydration Lending:1796256000",
+    "llama:PEAKDEFI:1796342400",
+    "llama:ICPSwap:1796169600"
   ],
   "lastCpiPeriod": "2026-09-01",
   "sentFedLinks": [
@@ -67,6 +70,7 @@
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+    "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
   ]
 }
