@@ -56,7 +56,11 @@
     "llama:ICPSwap:1796169600",
     "llama:Dory:1796515200",
     "llama:TokenWorks:1796428800",
-    "llama:Moola Market:1796342400"
+    "llama:Moola Market:1796342400",
+    "llama:Bebop:1796428800",
+    "llama:MSTFinance:1796601600",
+    "llama:Hegic:1796515200",
+    "llama:IOTA EVM:1796515200"
   ],
   "lastCpiPeriod": "2026-09-01",
   "sentFedLinks": [
