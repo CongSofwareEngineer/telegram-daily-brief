@@ -61,7 +61,9 @@
     "llama:MSTFinance:1796601600",
     "llama:Hegic:1796515200",
     "llama:IOTA EVM:1796515200",
-    "llama:DorkFi:1796601600"
+    "llama:DorkFi:1796601600",
+    "llama:Astroport:1796688000",
+    "llama:Skate AMM:1796688000"
   ],
   "lastCpiPeriod": "2026-09-01",
   "sentFedLinks": [
