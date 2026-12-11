@@ -65,7 +65,7 @@
     "llama:Astroport:1796688000",
     "llama:Skate AMM:1796688000"
   ],
-  "lastCpiPeriod": "2026-09-01",
+  "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
@@ -83,6 +83,7 @@
     "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
   ]
 }
