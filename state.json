@@ -64,7 +64,8 @@
     "llama:DorkFi:1796601600",
     "llama:Astroport:1796688000",
     "llama:Skate AMM:1796688000",
-    "llama:Hylo Protocol:1796947200"
+    "llama:Hylo Protocol:1796947200",
+    "llama:Choice Exchange CLMM:1797120000"
   ],
   "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
