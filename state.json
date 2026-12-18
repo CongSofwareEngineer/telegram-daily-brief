@@ -73,7 +73,11 @@
     "llama:NiftyConnect:1797206400",
     "llama:PoolTogether V3:1797292800",
     "llama:Initia:1797379200",
-    "llama:YYDS:1797292800"
+    "llama:YYDS:1797292800",
+    "llama:Drift Trade:1797465600",
+    "llama:CosmicSignatureGame:1797465600",
+    "llama:Ammalgam DLEX:1797379200",
+    "llama:Telos EVM:1797465600"
   ],
   "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
@@ -95,6 +99,9 @@
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
   ]
 }
