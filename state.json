@@ -77,7 +77,11 @@
     "llama:Drift Trade:1797465600",
     "llama:CosmicSignatureGame:1797465600",
     "llama:Ammalgam DLEX:1797379200",
-    "llama:Telos EVM:1797465600"
+    "llama:Telos EVM:1797465600",
+    "llama:stBNB:1797552000",
+    "llama:Flex:1797465600",
+    "llama:Auric Network:1797552000",
+    "llama:TokenWorks:1797552000"
   ],
   "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
