@@ -81,7 +81,11 @@
     "llama:stBNB:1797552000",
     "llama:Flex:1797465600",
     "llama:Auric Network:1797552000",
-    "llama:TokenWorks:1797552000"
+    "llama:TokenWorks:1797552000",
+    "llama:Gala Bridge:1797552000",
+    "llama:EVAA Protocol:1797638400",
+    "llama:Panoptic V2:1797638400",
+    "llama:BFZ:1797465600"
   ],
   "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
