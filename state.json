@@ -85,7 +85,15 @@
     "llama:Gala Bridge:1797552000",
     "llama:EVAA Protocol:1797638400",
     "llama:Panoptic V2:1797638400",
-    "llama:BFZ:1797465600"
+    "llama:BFZ:1797465600",
+    "llama:TAC Cross Chain Layer:1797811200",
+    "llama:Doge.gay Bridge:1797724800",
+    "llama:DexFi Aggregator:1797724800",
+    "llama:SynFutures V3:1797811200",
+    "llama:Kai Finance:1797724800",
+    "llama:Supra:1797552000",
+    "llama:Gate Web3:1797638400",
+    "llama:QuipuSwap V3:1797638400"
   ],
   "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
@@ -110,6 +118,7 @@
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
   ]
 }
