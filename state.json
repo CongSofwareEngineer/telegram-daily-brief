@@ -93,7 +93,9 @@
     "llama:Kai Finance:1797724800",
     "llama:Supra:1797552000",
     "llama:Gate Web3:1797638400",
-    "llama:QuipuSwap V3:1797638400"
+    "llama:QuipuSwap V3:1797638400",
+    "llama:Jasper Vault PPO:1797897600",
+    "llama:CoTrader (Bancor LM fund):1797897600"
   ],
   "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
