@@ -96,7 +96,8 @@
     "llama:QuipuSwap V3:1797638400",
     "llama:Jasper Vault PPO:1797897600",
     "llama:CoTrader (Bancor LM fund):1797897600",
-    "llama:Paribu:1797897600"
+    "llama:Paribu:1797897600",
+    "llama:Symbiosis:1797897600"
   ],
   "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
