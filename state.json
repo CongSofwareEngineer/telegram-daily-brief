@@ -98,7 +98,9 @@
     "llama:CoTrader (Bancor LM fund):1797897600",
     "llama:Paribu:1797897600",
     "llama:Symbiosis:1797897600",
-    "llama:Reflecto USD (RUSD):1797811200"
+    "llama:Reflecto USD (RUSD):1797811200",
+    "llama:Evernode:1797897600",
+    "llama:GLIF:1797638400"
   ],
   "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
