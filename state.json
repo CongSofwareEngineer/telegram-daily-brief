@@ -108,7 +108,11 @@
     "llama:Gno.land (wugnot):1798070400",
     "llama:Saturn Swap:1797897600",
     "llama:Coinbase:1798156800",
-    "llama:Umbra Privacy V1:1798156800"
+    "llama:Umbra Privacy V1:1798156800",
+    "llama:Curve DEX:1798243200",
+    "llama:BOSS Token:1798243200",
+    "llama:Launchnodes (Lido):1798156800",
+    "llama:MOOAR:1798329600"
   ],
   "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
