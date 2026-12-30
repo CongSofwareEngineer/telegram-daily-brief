@@ -125,7 +125,9 @@
     "llama:Pala NFT Marketplace:1798070400",
     "llama:Cashtab:1798329600",
     "llama:BitMart:1797984000",
-    "llama:Magic Eden:1798070400"
+    "llama:Magic Eden:1798070400",
+    "llama:Brasil Bitcoin:1798502400",
+    "llama:Save:1798416000"
   ],
   "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
@@ -151,6 +153,7 @@
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
   ]
 }
