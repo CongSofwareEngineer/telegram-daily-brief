@@ -128,7 +128,12 @@
     "llama:Magic Eden:1798070400",
     "llama:Brasil Bitcoin:1798502400",
     "llama:Save:1798416000",
-    "llama:Ebisus Bay:1798416000"
+    "llama:Ebisus Bay:1798416000",
+    "llama:Bittensor:1798588800",
+    "llama:Tizi:1798156800",
+    "llama:Parallel Lending:1798416000",
+    "llama:Nexion (LP Rewards):1798416000",
+    "llama:Pumper Launchpad:1798588800"
   ],
   "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
@@ -155,6 +160,7 @@
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
   ]
 }
