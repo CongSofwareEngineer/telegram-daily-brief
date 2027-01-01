@@ -133,7 +133,11 @@
     "llama:Tizi:1798156800",
     "llama:Parallel Lending:1798416000",
     "llama:Nexion (LP Rewards):1798416000",
-    "llama:Pumper Launchpad:1798588800"
+    "llama:Pumper Launchpad:1798588800",
+    "llama:FlashMall:1798588800",
+    "llama:WhaleBit CES:1798588800",
+    "llama:Minswap (Farming Wallet):1798588800",
+    "llama:Liberty Swap:1798675200"
   ],
   "lastCpiPeriod": "2026-11-01",
   "sentFedLinks": [
